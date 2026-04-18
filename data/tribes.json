@@ -1,0 +1,82 @@
+[
+  {
+    "categoryName": "Creatures of God",
+    "items": ["Lion", "Dove", "Sheep", "Donkey", "Fish"]
+  },
+  {
+    "categoryName": "Famous Leaders",
+    "items": ["Noah", "Moses", "David", "Mary", "Peter"]
+  },
+  {
+    "categoryName": "Sacred Places",
+    "items": ["Garden", "Mountain", "Desert", "City", "River"]
+  },
+  {
+    "categoryName": "The Creation",
+    "items": ["Sun", "Moon", "Stars", "Trees", "Rain"]
+  },
+  {
+    "categoryName": "Biblical Objects",
+    "items": ["Wooden Staff", "Small Sling", "Golden Crown", "Cross", "Stone Tablet"]
+  },
+  {
+    "categoryName": "Great Miracles",
+    "items": ["The Flood", "Parting Sea", "Healing", "Water to Wine", "Resurrection"]
+  },
+  {
+    "categoryName": "Books of Wisdom",
+    "items": ["Genesis", "Psalms", "Gospel", "Letters", "Revelation"]
+  },
+  {
+    "categoryName": "Fruits of the Earth",
+    "items": ["Apple", "Grape", "Fig", "Pomegranate", "Olive"]
+  },
+  {
+    "categoryName": "Daily Tools",
+    "items": ["Fishing Net", "Oil Lamp", "Trumpet", "Hammer", "Basket"]
+  },
+  {
+    "categoryName": "Signs in the Sky",
+    "items": ["Rainbow", "Thunder", "Wind", "Bright Star", "White Cloud"]
+  },
+  {
+    "categoryName": "Royal Colors",
+    "items": ["Purple", "Gold", "Pure White", "Scarlet Red", "Deep Blue"]
+  },
+  {
+    "categoryName": "Holy Numbers",
+    "items": ["One", "Three", "Seven", "Twelve", "Forty"]
+  },
+  {
+    "categoryName": "The Family",
+    "items": ["Father", "Mother", "Brother", "Sister", "Child"]
+  },
+  {
+    "categoryName": "The Living Body",
+    "items": ["Heart", "Hand", "Eye", "Feet", "Mouth"]
+  },
+  {
+    "categoryName": "Biblical Workers",
+    "items": ["Shepherd", "Fisherman", "Carpenter", "King", "Teacher"]
+  },
+  {
+    "categoryName": "Blessed Food",
+    "items": ["Honey", "Milk", "Bread", "Grain", "Wine"]
+  },
+  {
+    "categoryName": "Light and Fire",
+    "items": ["Burning Bush", "Lampstand", "Torch", "Sunshine", "Candle"]
+  },
+  {
+    "categoryName": "Living Water",
+    "items": ["Deep Well", "Running Stream", "Rainfall", "Great Sea", "Dew"]
+  },
+  {
+    "categoryName": "Spiritual Armor",
+    "items": ["Shield", "Sword", "Helmet", "Belt", "Sandals"]
+  },
+  {
+    "categoryName": "Faithful Acts",
+    "items": ["Prayer", "Singing", "Giving", "Fast", "Trust"]
+  }
+]
