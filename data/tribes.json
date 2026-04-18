@@ -13,7 +13,7 @@
   },
   {
     "categoryName": "The Creation",
-    "items": ["Sun", "Moon", "Stars", "Trees", "Rain"]
+    "items": ["Sun", "Moon", "Stars", "Trees", "Clouds"]
   },
   {
     "categoryName": "Biblical Objects",
@@ -37,7 +37,7 @@
   },
   {
     "categoryName": "Signs in the Sky",
-    "items": ["Rainbow", "Thunder", "Wind", "Bright Star", "White Cloud"]
+    "items": ["Rainbow", "Thunder", "Wind", "Bright Star", "Lightning"]
   },
   {
     "categoryName": "Royal Colors",
